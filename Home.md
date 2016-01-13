@@ -1,0 +1,1 @@
+There is no wiki yet, but a [documentation](https://wpfilebase.com/documentation/).
